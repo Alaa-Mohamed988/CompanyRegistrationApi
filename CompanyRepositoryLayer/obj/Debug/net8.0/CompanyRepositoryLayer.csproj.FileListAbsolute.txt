@@ -1,0 +1,16 @@
+E:\Backed Interview\CompanyRegPublish\CompanyRepositoryLayer\bin\Debug\net8.0\CompanyRepositoryLayer.deps.json
+E:\Backed Interview\CompanyRegPublish\CompanyRepositoryLayer\bin\Debug\net8.0\CompanyRepositoryLayer.dll
+E:\Backed Interview\CompanyRegPublish\CompanyRepositoryLayer\bin\Debug\net8.0\CompanyRepositoryLayer.pdb
+E:\Backed Interview\CompanyRegPublish\CompanyRepositoryLayer\bin\Debug\net8.0\CompanyDataLayer.dll
+E:\Backed Interview\CompanyRegPublish\CompanyRepositoryLayer\bin\Debug\net8.0\CompanyDataLayer.pdb
+E:\Backed Interview\CompanyRegPublish\CompanyRepositoryLayer\obj\Debug\net8.0\CompanyRepositoryLayer.csproj.AssemblyReference.cache
+E:\Backed Interview\CompanyRegPublish\CompanyRepositoryLayer\obj\Debug\net8.0\CompanyRepositoryLayer.GeneratedMSBuildEditorConfig.editorconfig
+E:\Backed Interview\CompanyRegPublish\CompanyRepositoryLayer\obj\Debug\net8.0\CompanyRepositoryLayer.AssemblyInfoInputs.cache
+E:\Backed Interview\CompanyRegPublish\CompanyRepositoryLayer\obj\Debug\net8.0\CompanyRepositoryLayer.AssemblyInfo.cs
+E:\Backed Interview\CompanyRegPublish\CompanyRepositoryLayer\obj\Debug\net8.0\CompanyRepositoryLayer.csproj.CoreCompileInputs.cache
+E:\Backed Interview\CompanyRegPublish\CompanyRepositoryLayer\obj\Debug\net8.0\CompanyRepositoryLayer.sourcelink.json
+E:\Backed Interview\CompanyRegPublish\CompanyRepositoryLayer\obj\Debug\net8.0\CompanyR.86EC8DA4.Up2Date
+E:\Backed Interview\CompanyRegPublish\CompanyRepositoryLayer\obj\Debug\net8.0\CompanyRepositoryLayer.dll
+E:\Backed Interview\CompanyRegPublish\CompanyRepositoryLayer\obj\Debug\net8.0\refint\CompanyRepositoryLayer.dll
+E:\Backed Interview\CompanyRegPublish\CompanyRepositoryLayer\obj\Debug\net8.0\CompanyRepositoryLayer.pdb
+E:\Backed Interview\CompanyRegPublish\CompanyRepositoryLayer\obj\Debug\net8.0\ref\CompanyRepositoryLayer.dll

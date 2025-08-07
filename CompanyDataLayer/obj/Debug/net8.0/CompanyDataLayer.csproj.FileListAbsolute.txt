@@ -1,0 +1,13 @@
+E:\Backed Interview\CompanyRegPublish\CompanyDataLayer\bin\Debug\net8.0\CompanyDataLayer.deps.json
+E:\Backed Interview\CompanyRegPublish\CompanyDataLayer\bin\Debug\net8.0\CompanyDataLayer.dll
+E:\Backed Interview\CompanyRegPublish\CompanyDataLayer\bin\Debug\net8.0\CompanyDataLayer.pdb
+E:\Backed Interview\CompanyRegPublish\CompanyDataLayer\obj\Debug\net8.0\CompanyDataLayer.csproj.AssemblyReference.cache
+E:\Backed Interview\CompanyRegPublish\CompanyDataLayer\obj\Debug\net8.0\CompanyDataLayer.GeneratedMSBuildEditorConfig.editorconfig
+E:\Backed Interview\CompanyRegPublish\CompanyDataLayer\obj\Debug\net8.0\CompanyDataLayer.AssemblyInfoInputs.cache
+E:\Backed Interview\CompanyRegPublish\CompanyDataLayer\obj\Debug\net8.0\CompanyDataLayer.AssemblyInfo.cs
+E:\Backed Interview\CompanyRegPublish\CompanyDataLayer\obj\Debug\net8.0\CompanyDataLayer.csproj.CoreCompileInputs.cache
+E:\Backed Interview\CompanyRegPublish\CompanyDataLayer\obj\Debug\net8.0\CompanyDataLayer.sourcelink.json
+E:\Backed Interview\CompanyRegPublish\CompanyDataLayer\obj\Debug\net8.0\CompanyDataLayer.dll
+E:\Backed Interview\CompanyRegPublish\CompanyDataLayer\obj\Debug\net8.0\refint\CompanyDataLayer.dll
+E:\Backed Interview\CompanyRegPublish\CompanyDataLayer\obj\Debug\net8.0\CompanyDataLayer.pdb
+E:\Backed Interview\CompanyRegPublish\CompanyDataLayer\obj\Debug\net8.0\ref\CompanyDataLayer.dll
